@@ -1,0 +1,40 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color:sandybrown;
+  color: #333;
+}
+
+header {
+  background-color:rosybrown;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+nav {
+  background-color:brown;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: lightskyblue;
+  margin: 0 15px;
+  text-decoration: none;
+}
+
+section {
+  padding: 20px;
+}
+
+footer {
+  background-color:lightcoral;
+  color: mediumvioletred;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
+front{
+	c
